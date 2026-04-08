@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+}
+
+.pokedex-container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #1a1a2e;
+  color: white;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+}
+
+.pokedex-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.pokemon-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input {
+  padding: 10px;
+  border: 1px solid #333;
+  border-radius: 5px;
+  background: #2a2a3e;
+  color: white;
+  font-size: 16px;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #4a90e2;
+}
+
+.form-action {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-submit, .btn-cancel, .btn-edit, .btn-delete {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.btn-submit {
+  background: #4a90e2;
+  color: white;
+}
+
+.btn-submit:hover:not(:disabled) {
+  background: #357abd;
+}
+
+.btn-submit:disabled {
+  background: #666;
+  cursor: not-allowed;
+}
+
+.btn-cancel {
+  background: #666;
+  color: white;
+}
+
+.btn-cancel:hover {
+  background: #555;
+}
+
+.pokemon-grid {
+  margin-top: 30px;
+}
+
+.pokemon-card {
+  background: #ffffff;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #4a90e2;
+}
+
+.card-info strong {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.card-info span {
+  color: #ccc;
+}
+
+.card-info p {
+  margin: 10px 0 0 0;
+  color: #aaa;
+}
+
+.card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn-edit {
+  background: #7ed321;
+  color: white;
+  flex: 1;
+}
+
+.btn-edit:hover {
+  background: #65b119;
+}
+
+.btn-delete {
+  background: #d0021b;
+  color: white;
+  flex: 1;
+}
+
+.btn-delete:hover {
+  background: #b71c1c;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background: #333;
+  margin: 20px 0;
+}
+
+h3 {
+  text-align: center;
+  margin-top: 30px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .form-action,
+  .card-actions {
+    flex-direction: column;
+  }
+}
